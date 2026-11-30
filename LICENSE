@@ -1,0 +1,16 @@
+このリポジトリの内容は、部分ごとに次の扱いとなります。
+
+1. オリジナル部分（アプリのコード＝src/ の app.html・judge.js・form.js・build.py・prep.js・tests/ など、読み問題の例文＝src/readings.txt、デザイン、生成した index.html のうち下の2・3を除く部分）
+   Copyright (c) 2026 ゆめラボ  All rights reserved.
+   無断での複製・転載・改変・再配布・販売を禁じます。
+   公開サイト（https://yume-labo.github.io/kanji/）で、アプリを学習のために使うことは自由です。
+   上記以外の利用（教材への組み込み、再公開など）をご希望の場合は、事前にご相談ください。
+
+2. 筆順データ（src/strokes.json、および index.html に埋め込まれた筆順データ）
+   KanjiVG（Copyright (C) 2009-2011 Ulrich Apel、http://kanjivg.tagaini.net ）を元にしています。
+   元データは Creative Commons 表示-継承 3.0（CC BY-SA 3.0、https://creativecommons.org/licenses/by-sa/3.0/ ）で提供されています。
+   本リポジトリでは、元データの各画に、とめ・はね・はらいの種別を加え、囲みのある字の縦画の一部を延ばす加工をしています。
+   この筆順データ（加工後を含む）は、CC BY-SA 3.0 のもとで、同じ条件で利用できます。
+
+3. フォント
+   Klee One（SIL Open Font License 1.1）。Google Fonts から読み込んでおり、本リポジトリには含みません。
